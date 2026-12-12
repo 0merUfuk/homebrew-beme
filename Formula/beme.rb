@@ -40,6 +40,6 @@ class Beme < Formula
   end
 
   test do
-    assert_match "beme", shell_output("#{bin}/beme --version", 2)
+    assert_match "beme", shell_output("#{bin}/beme --version 2>&1", 2)
   end
 end
