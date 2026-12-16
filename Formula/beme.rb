@@ -1,28 +1,28 @@
 class Beme < Formula
   desc "Local-first personal execution-context runtime for AI agents"
   homepage "https://github.com/0merUfuk/beme"
-  version "0.1.0-alpha.1"
+  version "0.1.0-alpha.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/0merUfuk/beme/releases/download/v0.1.0-alpha.1/beme-darwin-arm64.tar.gz"
-      sha256 "5ae0c92bba1b27b0229bc764e583e7d8327aae26a2fb0ca4a089c029cf0c9a32"
+      url "https://github.com/0merUfuk/beme/releases/download/v0.1.0-alpha.4/beme_0.1.0-alpha.4_darwin_arm64.tar.gz"
+      sha256 "c9fa3c6baaceff6baf0851fd058f41904a86c8b2b5880caa0130b163f1b4dd92"
     end
     on_intel do
-      url "https://github.com/0merUfuk/beme/releases/download/v0.1.0-alpha.1/beme-darwin-amd64.tar.gz"
-      sha256 "ab65ee7488277631c69ec1f5989a96133d74d2aae97514fa318aa61d4c5c2e62"
+      url "https://github.com/0merUfuk/beme/releases/download/v0.1.0-alpha.4/beme_0.1.0-alpha.4_darwin_amd64.tar.gz"
+      sha256 "5ba113c3d2dcb4652bf6c24c78bdbcdc39ea66ba24791568985e3e0b82e2a350"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/0merUfuk/beme/releases/download/v0.1.0-alpha.1/beme-linux-arm64.tar.gz"
-      sha256 "578b382cfa54b3ba8790d3c7ddb2238a9546fc10348b46ca2c15234be996feec"
+      url "https://github.com/0merUfuk/beme/releases/download/v0.1.0-alpha.4/beme_0.1.0-alpha.4_linux_arm64.tar.gz"
+      sha256 "3e6767976efb064dc13fe7feb7d996c7a8195f23da30e20a1fe90999ab846a84"
     end
     on_intel do
-      url "https://github.com/0merUfuk/beme/releases/download/v0.1.0-alpha.1/beme-linux-amd64.tar.gz"
-      sha256 "2c4faf4ae795300f78eaa8a5a99c110c3b6d708454f58c239c86bdbef11c6069"
+      url "https://github.com/0merUfuk/beme/releases/download/v0.1.0-alpha.4/beme_0.1.0-alpha.4_linux_amd64.tar.gz"
+      sha256 "13dc7058e0be039f281b31d69722aefea9e8e4090c3c94c2f18d285f6843703a"
     end
   end
 
@@ -40,6 +40,6 @@ class Beme < Formula
   end
 
   test do
-    assert_match "beme", shell_output("#{bin}/beme --version 2>&1", 2)
+    assert_match version.to_s, shell_output("#{bin}/beme --version")
   end
 end
